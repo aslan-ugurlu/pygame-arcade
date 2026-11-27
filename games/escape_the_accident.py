@@ -58,7 +58,7 @@ class Player(pygame.sprite.Sprite):
 class Heart(pygame.sprite.Sprite):
     def __init__(self):
         super().__init__()
-        self.image = pygame.image.load("543f3cd4-7d3a-4860-bcd6-c8afeaa86c56.png")
+        self.image = pygame.image.load("life.png")
         self.rect = self.image.get_rect()
         self.rect.center =(random.randint(40,s_w-40),0)
     def move(self):
@@ -89,7 +89,7 @@ pygame.time.set_timer(inc_speed,1000)
 pygame.time.set_timer(spawn_heart,5000)
 
 lives = 3
-heart_icon = pygame.image.load("543f3cd4-7d3a-4860-bcd6-c8afeaa86c56.png")
+heart_icon = pygame.image.load("life.png")
 
 while True:
     for event in pygame.event.get():
